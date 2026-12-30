@@ -1,0 +1,16 @@
+name: frontierbuilder-radar
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ai
+  tags:
+    - ai
+    - remote
+about:
+  title: Frontier Builder Radar
+  description: Read-only, no auth. AI tool pitfalls; scan facts and tool-list checks for MCP Registry servers.
+  icon: https://frontierbuilder.ai/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://mcp.frontierbuilder.ai/mcp
